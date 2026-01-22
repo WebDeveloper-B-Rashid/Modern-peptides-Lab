@@ -75,7 +75,7 @@ body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica
 .socials img{width:28px;height:28px;display:inline-block}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:0.8rem;border-top:1px solid #eee;margin-top:1rem;color:var(--muted)}
 .tiny-links a{margin-left:0.6rem;color:var(--muted);text-decoration:none}
-
+.col p{text-align: justify;}
 /* Modal */
 .modal{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:80}
 .modal[aria-hidden="false"]{display:flex}
