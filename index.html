@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="PeptiLux — modern peptide formulations. Clean product pages, filters, and fast checkout-ready layout." />
+  <title>PeptiLux — Modern Peptide Store</title>
+
+  <!-- Basic Open Graph (update when live) -->
+  <meta property="og:title" content="PeptiLux — Modern Peptide Store" />
+  <meta property="og:description" content="Clinically-inspired peptides — clear labels, lab images, and simple checkout." />
+  <meta property="og:image" content="images/hero.jpg" />
+
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"> -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- main script after DOM -->
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#">PeptiLux</a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#products">Shop</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <input id="searchInput" type="search" placeholder="Search peptides..." aria-label="Search products" />
+        <button id="cartBtn" class="icon-btn" aria-label="Open cart">Cart <span id="cartCount" class="badge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <!-- <img src="images/hero.jpg" alt="Peptide lab" class="hero-img" /> -->
+      <img src="images/03-header.jpg" alt="Peptide lab" class="hero-img" />
+
+    <div class="hero-inner wrap">
+      <h1>Modern peptides — lab-backed & clearly labeled</h1>
+      <p class="lede">A curated collection of premium peptides for performance, recovery, and wellness. Clean layout and easy checkout.</p>
+      <div class="hero-cta">
+        <a class="btn shopPep" href="#products">Shop Peptides</a>
+        <a class="btn ghost" href="#how-it-works">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="filters wrap">
+    <div class="filters-row">
+      <div class="filter-group">
+        <label for="purposeFilter">Purpose</label>
+        <select id="purposeFilter">
+          <option value="all">All</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="strengthFilter">Strength</label>
+        <select id="strengthFilter">
+          <option value="all">All</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="formFilter">Form</label>
+        <select id="formFilter">
+          <option value="all">All</option>
+        </select>
+      </div>
+
+      <div class="filter-actions">
+        <label for="sortSelect">Sort</label>
+        <select id="sortSelect">
+          <option value="popular">Most Popular</option>
+          <option value="price_asc">Price: Low → High</option>
+          <option value="price_desc">Price: High → Low</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product grid -->
+  <main class="wrap main" id="products">
+    <h2 class="section-title">Products</h2>
+    <div id="productCount" class="muted">Showing 0 products</div>
+    <section id="grid" class="grid"></section>
+
+    <div class="pager">
+      <button id="loadMore" class="btn ghost">Load more</button>
+    </div>
+  </main>
+
+  <!-- How it works -->
+  <section id="how-it-works" class="wrap info-grid">
+    <div>
+      <h3>Shopify-powered</h3>
+      <p>Manage products and discounts via Shopify Admin. We'll provide the Storefront integration for checkout when you're ready.</p>
+    </div>
+    <div>
+      <h3>Affiliate tracking</h3>
+      <p>Install an affiliate app (Refersion, LeadDyno, Affiliatly) and paste the vendor’s snippet into the theme's head or checkout success page.</p>
+    </div>
+    <div>
+      <h3>Filtering & UX</h3>
+      <p>Intuitive filters (purpose, strength, form) help customers find the right product quickly. Mobile-first layout ensures good checkout flow.</p>
+    </div>
+  </section>
+
+  <!-- About/Trust -->
+  <section id="about" class="wrap about">
+    <div class="about-inner">
+      <h3>Quality & Trust</h3>
+      <p>All products include batch lab reports available per product page. Add legal disclaimers and consult local regulations prior to selling peptides.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="col">
+        <h4>PeptiLux</h4>
+        <p>Modern peptides — lab-backed. Subscribe for updates and exclusive promos.</p>
+        <form id="subscribeForm" class="subscribe">
+          <input type="email" id="subscribeEmail" placeholder="Email address" aria-label="Subscribe email" />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="#products">All products</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h5>Follow</h5>
+        <div class="socials">
+          <a href="#" target="_blank" rel="noreferrer">
+                <a href="#" class="fa fa-facebook"></a>
+                <a href="#" class="fa fa-instagram"></a>
+                <a href="#" class="fa fa-twitter"></a>
+                <a href="#" class="fa fa-linkedin"></a>
+            <!-- <img src="images/facebook.svg" alt="Facebook" /> -->
+            </a>
+
+          <!-- <a href="#" target="_blank" rel="noreferrer"><img src="images/instagram.svg" alt="Instagram" /></a>
+          <a href="#" target="_blank" rel="noreferrer"><img src="images/twitter.svg" alt="Twitter" /></a>
+          <a href="#" target="_blank" rel="noreferrer"><img src="images/linkedin.svg" alt="LinkedIn" /></a> -->
+
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <small>© <span id="year"></span> PeptiLux. All rights reserved By Developer B. Rashid.</small>
+      <nav class="tiny-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Product modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close product">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <aside id="cart" class="cart" aria-hidden="true">
+    <div class="cart-inner">
+      <button id="cartClose" class="modal-close">✕</button>
+      <h3>Your cart</h3>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+        <div class="cart-actions">
+          <button id="checkoutBtn" class="btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- JSON-LD for SEO will be injected client-side by script.js -->
+  <script src="script.js" defer></script>
+</body>
+</html>
